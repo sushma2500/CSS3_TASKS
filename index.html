@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Community Event Portal</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Embedded style -->
+  <style>
+    .info-box {
+      background: #fff8e1;
+      border: 1px dashed #f0a500;
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      color: #7a5000;
+      border-radius: 4px;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner with inline style on heading -->
+  <header id="mainHeader">
+    <h1 style="color: #ff6b6b;">🏙️ Local Community Event Portal</h1>
+    <p>Connecting citizens · Celebrating community · Creating memories</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#events">Events</a>
+    <a href="#bulletin">Bulletin</a>
+    <a href="#admin">Admin</a>
+    <a href="#register">Register</a>
+  </nav>
+
+  <main>
+
+    <!-- Events Section -->
+    <section id="events">
+      <h2 class="section-header">Upcoming Events</h2>
+
+      <div class="rgba-demo">
+        📢 Special Offer Today — Free Entry for all Community Events!
+      </div>
+
+      <div class="eventCard">
+        <h3>🎵 Music Fest 2026</h3>
+        <p>Date: June 14, 2026 &nbsp;|&nbsp; Venue: Central Park Amphitheatre &nbsp;|&nbsp; Free Entry</p>
+        <a href="#register" class="cta-button">Register Now</a>
+      </div>
+
+      <div class="eventCard">
+        <h3>🍲 Food &amp; Culture Fair</h3>
+        <p>Date: July 5, 2026 &nbsp;|&nbsp; Venue: Town Square &nbsp;|&nbsp; Stalls from 50+ vendors</p>
+        <a href="#register" class="cta-button">Register Now</a>
+      </div>
+
+      <div class="eventCard">
+        <h3>⚽ Community Sports Day</h3>
+        <p>Date: August 10, 2026 &nbsp;|&nbsp; Venue: Sports Complex &nbsp;|&nbsp; All ages welcome</p>
+        <a href="#register" class="cta-button">Register Now</a>
+      </div>
+
+      <div class="eventCard">
+        <h3>🎨 Art &amp; Craft Exhibition</h3>
+        <p>Date: September 3, 2026 &nbsp;|&nbsp; Venue: City Gallery &nbsp;|&nbsp; Open to all</p>
+        <a href="#register" class="cta-button">Register Now</a>
+      </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section>
+      <h2 class="section-header">Quick Links</h2>
+      <div class="eventCard">
+        <h3>Navigate the Portal</h3>
+        <ul class="no-bullet-list">
+          <li><a href="#events">Upcoming Events</a></li>
+          <li><a href="#bulletin">Community Bulletin</a></li>
+          <li><a href="#admin">Admin Panel</a></li>
+          <li><a href="#register">Registration Form</a></li>
+        </ul>
+
+        <h3 style="margin-top: 18px;">Event Categories</h3>
+        <ul class="styled-list">
+          <li>Music &amp; Cultural Events</li>
+          <li>Food &amp; Lifestyle Fairs</li>
+          <li>Sports &amp; Fitness Activities</li>
+          <li>Art, Craft &amp; Exhibitions</li>
+          <li>Health &amp; Wellness Camps</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Admin Table Section -->
+    <section id="admin">
+      <h2 class="section-header">Admin Panel — Events Overview</h2>
+      <div class="eventCard" style="padding: 0; overflow: hidden;">
+        <table class="events-table">
+          <caption>📋 Community Events — Admin View</caption>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Event Name</th>
+              <th>Date</th>
+              <th>Venue</th>
+              <th>Registrations</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Music Fest 2026</td>
+              <td>14 Jun 2026</td>
+              <td>Central Park</td>
+              <td>312</td>
+              <td>✅ Open</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Food &amp; Culture Fair</td>
+              <td>05 Jul 2026</td>
+              <td>Town Square</td>
+              <td>198</td>
+              <td>✅ Open</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Sports Day</td>
+              <td>10 Aug 2026</td>
+              <td>Sports Complex</td>
+              <td>87</td>
+              <td>✅ Open</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Art Exhibition</td>
+              <td>03 Sep 2026</td>
+              <td>City Gallery</td>
+              <td>44</td>
+              <td>⏳ Coming Soon</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Health Camp</td>
+              <td>20 Sep 2026</td>
+              <td>Community Hall</td>
+              <td>211</td>
+              <td>✅ Open</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="register">
+      <h2 class="section-header">Event Registration</h2>
+      <div class="eventCard">
+        <div class="form-section">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your full name" required autofocus>
+
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter your email" required>
+
+          <label>Phone Number</label>
+          <input type="tel" placeholder="Enter 10-digit phone number">
+
+          <label>Event Date</label>
+          <input type="date" required>
+
+          <label>Select Event</label>
+          <select>
+            <option>Music Fest 2026</option>
+            <option>Food &amp; Culture Fair</option>
+            <option>Community Sports Day</option>
+            <option>Art &amp; Craft Exhibition</option>
+            <option>Health Camp</option>
+          </select>
+
+          <label>Message</label>
+          <textarea rows="4" placeholder="Any special requirements or message..."></textarea>
+
+          <button class="cta-button" type="button" onclick="document.getElementById('successMsg').innerText='✅ Registered Successfully!'">
+            Submit Registration
+          </button>
+          <p id="successMsg" style="color: green; font-weight: 600; margin-top: 8px;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Bulletin — Multi Column -->
+    <section id="bulletin">
+      <h2 class="section-header">Community Bulletin</h2>
+      <div class="news-bulletin">
+        <h3>📰 Monthly News — May 2026</h3>
+        <p>The city council has approved a new recreational park in the eastern district. Construction is expected to begin in August 2026 and will be completed within 18 months. Residents are encouraged to share their suggestions for amenities at the upcoming town hall meeting.</p>
+        <p>The annual Food &amp; Culture Fair is gaining record registrations this year. Over 50 vendors from across the region have confirmed their participation, promising a diverse culinary and artistic experience for all attendees.</p>
+        <p>The Community Sports Day committee has announced new categories for children under 12. Parents are encouraged to register early as slots are limited. Volunteers are also needed for event coordination — contact the council office for details.</p>
+        <p>The public library's digital literacy program will extend its weekend sessions through the summer months. Free training on basic computer skills, internet safety, and online job portals will be offered to senior citizens and job seekers.</p>
+        <p>Health Camp registration opens next week. Free check-ups, dental screenings, and nutrition counselling will be available. The camp is organized in collaboration with three local hospitals and is entirely free of charge for all residents.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 City Council &nbsp;|&nbsp; Local Community Event Portal &nbsp;|&nbsp; All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
